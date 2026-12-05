@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.swowanders.flatland",
+  "appName": "Flatland",
+  "webDir": "www",
+  "backgroundColor": "#F2EFE6",
+  "android": {
+    "allowMixedContent": false
+  }
+}
